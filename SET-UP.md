@@ -1,24 +1,30 @@
 These are the steps to set up the workspace for the project for Code4Fun members:
 
-1. If you do not have a Github account, create one at http://github.com
+**1. Create Github account**
+If you do not have a Github account, create one at https://github.com
 
-2. Code Editor
+**2. Code Editor**
 I suggest using Visual Studio Code. VS Code can be downloaded at https://code.visualstudio.com/
+A link you can also take a look at if you want to use VS Code: https://code.visualstudio.com/docs/editor/versioncontrol
 
-After downloading Github and VS Code, have a read at this: https://code.visualstudio.com/docs/editor/versioncontrol
+**3. Set up Git**
+Follow the instructions on the link below to install git
+https://www.linode.com/docs/development/version-control/how-to-install-git-on-linux-mac-and-windows/
 
-Summary of the most important points:
-+ To get started, clone our project on Github: go to our project's Github page (https://github.com/bte234/code4fun) => click on the green button "Clone or download", copy the link provided => then open VS Code, then hit the keys ⇧⌘P (Command + Shift + P) if you're a Mac user, hit the keys (Ctrl + Shift + P) if you're a Windows user, to see the Command Palette prompt => begin to type "Git: Clone" and choose the first option shown => paste the URL of our project that you just copied into the Command Palette prompt => Choose a folder you want to save our project in your computer => Enter => Done!
-+ Some essential steps (in order) we need to know to create a Pull Request (to get your code reviewed and approved):
-1. Type "git checkout -b <name of branch you are creating>" in the Terminal command line : create a branch to save your changes in
-2. After you're in this branch, only then you can start editing the code!
-3. After finishing editing the code, type: git add . (to add your changes to your branch)
-4. Then type : git commit -m <comments on what you have changed etc.> (to commit your changes to the branch)
-5. Type: git push origin master : push your code to the main branch - master branch (a.k.a a pull request!) DONE!
-6. Wait for review (send Anh, Harry, Prashan or Amir a message to let them know that you have requested code review to them)
+**4. Fork the repository**
+- Go to https://github.com/bte234/code4fun and click Fork (the button on the top right corner next to star and watch)
+- A Fork Repository (basically a copy of the project) will be added to your profile
 
+**5. Set up local environment**
+- Open the fork repository from your profile
+- Press the 'Clone or Download' button (the big green button on the right side)
+- In the Clone with HTTPs section, click the clipboard symbol to copy the clone URL for the repository.
+- Open terminal
+- Go to the folder that you want the project to be in (using 'cd' command)
+- Type 'git clone', and paste the url that you copied before, and hit enter
+- A folder named 'code4Fun' will be created, go to the folder by using the command 'cd code4fun'
 
-
-
-
-WIP
+**6. Set up upstream**
+- From the code4fun folder, type 'git remote add upstream https://github.com/bte234/code4fun.git'
+- The upstream remote repository should be set to the origin repository (basically setting the original project as the upper one to the local files).
+- Everything should be all set and ready to go! Refer to other Wiki for how to push and pull code
