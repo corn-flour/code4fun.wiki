@@ -29,3 +29,6 @@ https://www.linode.com/docs/development/version-control/how-to-install-git-on-li
 - From the code4fun folder, type 'git remote add upstream https://github.com/bte234/code4fun.git'
 - The upstream remote repository should be set to the origin repository (basically setting the original project as the upper one to the local files).
 - Everything should be all set and ready to go! Refer to other Wiki for how to push and pull code
+
+**Some useful links**
+- Get started with Github: https://guides.github.com/activities/hello-world/
