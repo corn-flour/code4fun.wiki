@@ -4,9 +4,9 @@ These are the steps to set up the workspace for the project for Code4Fun members
 If you do not have a Github account, create one at https://github.com
 
 **2. Code Editor**
-I suggest using Visual Studio Code. VS Code can be downloaded at https://code.visualstudio.com/
-
-A link you can also take a look at if you want to use VS Code: https://code.visualstudio.com/docs/editor/versioncontrol
+- Set up a code editor.
+- I suggest using Visual Studio Code. VS Code can be downloaded at https://code.visualstudio.com/
+- A link you can also take a look at if you want to use VS Code: https://code.visualstudio.com/docs/editor/versioncontrol
 
 **3. Set up Git**
 Follow the instructions on the link below to install git
