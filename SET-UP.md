@@ -4,6 +4,7 @@ These are the steps to set up the workspace for the project for Code4Fun members
 
 2. Code Editor
 I suggest using Visual Studio Code. VS Code can be downloaded at https://code.visualstudio.com/
+
 After downloading Github and VS Code, have a read at this: https://code.visualstudio.com/docs/editor/versioncontrol
 
 Summary of the most important points:
