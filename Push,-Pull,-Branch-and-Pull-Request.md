@@ -15,7 +15,7 @@ For all of these below, you need to go to the local repository folder in the ter
 - command 'git pull upstream master && git push origin master'. This will get any new changes from the main repository to your local folder, as well as pushing it to the fork repository in your profile
 
 **2. Create a branch**
-- Command 'git checkout -b branchName' to create a new branch (for example: git checkout -b test will create a test branch from master branch). -b means that we are creating a new branch, if you need to go to an existing branch, command 'git checkout branchName' (for eg: git checkout master will go to master branch).
+- Command 'git checkout -b branchName' to create a new branch (for example: git checkout -b test will create a test branch from master branch). -b means that we are creating a new branch, if you need to go to an existing branch, command 'git checkout branchName' (for eg: git checkout master will go to master branch). Check out wiki home page for branch naming convention.
 
 **3. Push code to branch**
 - After you have changes the codes and saved them, you will need to stage the changes and commit them before pushing.
@@ -27,7 +27,7 @@ For all of these below, you need to go to the local repository folder in the ter
 - Push the code to your fork repository (origin) using 'git push origin branchName' with branchName being the name of the branch you are currently on.
 
 **4. Create a Pull Request**
-- After pushing to your fork repository, from your fork's github page, go to pull request and create a new pull request from your branchName to origin. 
+- After pushing to your fork repository, from your fork's github page, go to pull request and create a new pull request from your branchName to origin. Checkout home wiki page for pull request structure. 
 - After the pull request is accepted, pull the code from upstream again using 'git pull upstream master && git push origin master'.
 
 ### III. Some useful links:
