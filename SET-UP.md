@@ -23,7 +23,7 @@ https://www.linode.com/docs/development/version-control/how-to-install-git-on-li
 - Open terminal
 - Go to the folder that you want the project to be in (using 'cd' command)
 - Type 'git clone', and paste the url that you copied before, and hit enter
-- A folder named 'code4Fun' will be created, go to the folder by using the command 'cd code4fun' for MacOS or 'cd/code4fun' for Windows.
+- A folder named 'code4Fun' will be created, go to the folder by using the command 'cd code4fun' (MacOS) or 'cd/code4fun' (Windows).
 
 **6. Set up upstream**
 - From the code4fun folder, type 'git remote add upstream https://github.com/bte234/code4fun.git'
