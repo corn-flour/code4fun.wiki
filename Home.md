@@ -7,11 +7,11 @@ Welcome to the code4fun wiki!
 * Every branch should follow the naming convention: [IssueNo]Feature/Bugfix. For example: [#13]Bugfix.
 * Every pull request must follow the following structure (the list dot is just a dash "-"):
 
-[IssueNo] Feature/Fixbug:
+[IssueNo] Feature/Bugfix:
 - Change1
 - Change2
 
-- Note: Issue Number can be gotten from the issue page [here](https://github.com/bte234/code4fun/issues). 'Feature' is used when a new feature is added (the issue is adding new feature) in the Pull Request, and 'Fixbug' is used when the Pull Request is a bugfix (when the issue is a bug, or when the feature of the issue caused a bug).
+- Note: Issue Number can be gotten from the issue page [here](https://github.com/bte234/code4fun/issues). 'Feature' is used when a new feature is added (the issue is adding new feature) in the Pull Request, and 'Bugfix' is used when the Pull Request is a bugfix (when the issue is a bug, or when the feature of the issue caused a bug).
 
 An example pull request:
 
