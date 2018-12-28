@@ -5,6 +5,7 @@ If you do not have a Github account, create one at https://github.com
 
 **2. Code Editor**
 I suggest using Visual Studio Code. VS Code can be downloaded at https://code.visualstudio.com/
+
 A link you can also take a look at if you want to use VS Code: https://code.visualstudio.com/docs/editor/versioncontrol
 
 **3. Set up Git**
