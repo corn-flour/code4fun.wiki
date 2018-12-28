@@ -4,6 +4,7 @@ Welcome to the code4fun wiki!
 2. You can check out the [Push, Pull, Branch and Pull Request](https://github.com/bte234/code4fun/wiki/Push,-Pull,-Branch-and-Pull-Request) wiki if you want to know how to contribute to the project.
 3. Note:
 * Each issue is linked to the Trello board of this project. If you are a Code4Fun member, join the board to get your assigned tasks.
+* Every branch should follow the naming convention: [IssueNo]Feature/Bugfix. For example: [#13]Bugfix.
 * Every pull request must follow the following structure (the list dot is just a dash "-"):
 
 [IssueNo] Feature/Fixbug:
