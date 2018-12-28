@@ -23,6 +23,7 @@ For all of these below, you need to go to the local repository folder in the ter
 - To stage the changed file, use 'git add fileName' command, such as 'git add index.html'. To add all changed files, use 'git add .'
 - staging specifies the changes that you want to commit.
 - To commit (actually changes it) the stages changes, use 'git commit -m "messagehere"' (for eg: git commit -m "fix a bug with index page"). '-m' specifies the message for the commit, and every commit needs a message. After committing, your chages have been set in local repository.
+- _**Note**_: on VS Code, you can stage and commit your changes without needing to use command lines
 - Push the code to your fork repository (origin) using 'git push origin branchName' with branchName being the name of the branch you are currently on
 
 **4. Create a Pull Request**
